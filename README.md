@@ -1,1 +1,1 @@
-# 3rd-year-mini-project
+# third-year-mini-project

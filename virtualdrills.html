@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DisasterPrep — Virtual Drill</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <img src="/assets/logo.png" alt="logo" class="logo"/>
+    <h1>Virtual Drill — Fire Evacuation</h1>
+  </header>
+
+  <main class="container">
+    <section class="drill-card">
+      <div class="drill-info">
+        <h2 id="drill-title">Fire Evacuation</h2>
+        <p id="drill-desc">Practice evacuating the building safely when a fire alarm sounds.</p>
+      </div>
+
+      <div class="drill-actions">
+        <label for="role">Choose role:</label>
+        <select id="role">
+          <option value="student">Student</option>
+          <option value="teacher">Teacher</option>
+          <option value="admin">Admin</option>
+        </select>
+
+        <button id="start-btn" class="btn">Start Drill</button>
+        <button id="abort-btn" class="btn secondary" disabled>Abort</button>
+      </div>
+
+      <div id="stage" class="stage hidden">
+        <div id="timer" class="timer">00:00</div>
+        <div id="instruction" class="instruction">Press Start to begin.</div>
+
+        <div id="controls" class="controls">
+          <button id="action-ok" class="btn" disabled>Mark: Completed</button>
+          <button id="action-skip" class="btn secondary" disabled>Skip</button>
+        </div>
+
+        <div id="log" class="log"></div>
+      </div>
+
+      <div id="resultModal" class="modal hidden">
+        <div class="modal-content">
+          <h3>Drill Result</h3>
+          <p id="result-text"></p>
+          <button id="close-result" class="btn">Close</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/drill.js"></script>
+</body>
+</html>
